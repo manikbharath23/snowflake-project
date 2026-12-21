@@ -1,50 +1,127 @@
-Retail Sales Data Engineering & Analytics Pipeline
+🛒 Retail Sales Data Engineering & Analytics Pipeline
 
-📌 Project Overview
+</p>📌 Project Overview
 
-This repository showcases my hands-on experience with a Retail Sales Data Engineering & Analytics Pipeline.
+This project focuses on building an end-to-end Retail Sales Data Engineering & Analytics Pipeline using Snowflake.
 
-The project documentation is presented through screenshots captured at different layers of the data engineering workflow. These screenshots have been combined into a PDF to provide a visual walkthrough of the project implementation.
+It covers data ingestion, transformation, incremental processing, interactive visualization, and AI-powered sales analysis.
 
-🎯 Project Objectives
+The pipeline transforms raw retail sales transactions into structured, analytics-ready data and provides business insights through interactive dashboards and a Retail Sales Insights Copilot.
 
-- Understand the end-to-end data engineering workflow.
-- Explore different layers of the data pipeline.
-- Understand data ingestion, processing and transformation.
-- Explore Snowflake-based data engineering concepts.
-- Understand how data moves through different pipeline layers.
+🛠️ Technologies & Tools Used
 
-🛠️ Technologies
+Category| Technologies
+☁️ Cloud Data Warehouse| Snowflake
+💻 Programming Language| Python
+🗄️ Query Language| SQL
+📊 Visualization| Streamlit, Plotly, Altair
+🔄 Data Ingestion| Snowflake Stages, File Formats, COPY INTO
+⚙️ Data Transformation| SQL, User-Defined Functions (UDFs)
+♻️ Incremental Processing| Streams, Tasks, MERGE
+🤖 Generative AI| Snowflake Cortex LLM
+🧠 AI Analytics| Cortex Analyst
+🔎 AI Search| Cortex Search
+🤝 AI Agents| Cortex Agents
+✨ SQL Assistance| Snowflake CoCo (Cortex Code)
+📈 Machine Learning| Revenue Forecasting
 
-- Snowflake
-- SQL
-- Python
-- Data Engineering
-- ETL / ELT
+🏗️ Project Architecture
+
+The project consists of five major layers:
+
+1️⃣ Data Ingestion Layer
+
+- Configured Snowflake Warehouse, Database, and Schema.
+- Created CSV File Format.
+- Created Snowflake Internal Stage for raw data storage.
+- Uploaded source retail sales CSV files.
+- Created STG_ORDERS staging table.
+- Loaded data using the COPY INTO command.
+- Verified successful ingestion using Snowflake Load History.
+
+2️⃣ Data Transformation Layer
+
+- Created SQL User-Defined Functions (UDFs).
+- Extracted Order Year.
+- Calculated Days to Ship.
+- Standardized Customer ID, Order ID, and Product ID.
+- Calculated Sales using Price × Quantity.
+- Created RETAIL_TABLE as the final target table.
+- Applied transformations to generate analytics-ready data.
+
+3️⃣ Incremental Data Processing Layer
+
+- Created STG_ORDERS_STREAM to capture data changes.
+- Created automated processing using Snowflake Tasks.
+- Used MERGE to insert new records and update existing records.
+- Enabled scheduled task execution.
+- Tested INSERT, UPDATE, and DELETE scenarios.
+
+4️⃣ Data Visualization Layer
+
+Developed interactive sales analytics using Streamlit in Snowflake.
+
+📊 Key Visualizations:
+
+- 💰 Revenue and Discount KPIs.
+- 🏆 Top-performing product categories.
+- 🌍 City-wise sales performance using Plotly Heatmap.
+- 🚚 Shipping mode and delivery time analysis.
+- 📈 Yearly sales trends across customer segments.
+- 📊 Average order value comparison.
+- 👥 Repeat customer analysis.
+- 🔍 Product performance using Scatter Plot.
+
+🎛️ Interactive Filters:
+
+- Region
+- Category
+- Order Date Range
+
+5️⃣ AI/ML & Generative AI Layer
+
+Developed a Retail Sales Insights Copilot using Snowflake Cortex capabilities.
+
+Feature| Implementation
+🧩 Semantic View| Business-friendly representation of retail data
+🤖 Cortex LLM| Natural-language sales summaries
+💬 Cortex Analyst| Natural-language business queries
+📈 ML Forecasting| Future revenue forecasting
+🔎 Cortex Search| Discount and shipping policy search
+🧠 Cortex Agents| Combines sales analysis and policy search
+✨ Snowflake CoCo| SQL generation and validation
+🖥️ Streamlit| Interactive Copilot interface
+
+🎯 Key Outcomes
+
+- ✅ Successfully ingested 9,995 source records with zero loading errors.
+- ✅ Transformed raw retail data into structured, analytics-ready records.
+- ✅ Implemented incremental data processing using Streams and Tasks.
+- ✅ Developed interactive sales visualizations.
+- ✅ Integrated Snowflake Cortex AI capabilities for business insights.
+- ✅ Implemented machine learning-based revenue forecasting.
 
 📂 Project Documentation
 
-The complete project walkthrough is available in the PDF below.
+The "documentation/PROJECT.pdf" file contains screenshots of the project implementation, including:
 
-📄 "View Retail Sales Project Documentation" (documentation/Retail_Sales_Project_Documentation.pdf)
+- Data ingestion and transformation steps.
+- Incremental processing implementation.
+- Streamlit visualizations.
+- Snowflake Cortex AI/ML implementation.
 
-The PDF contains screenshots of the different project layers, providing a visual explanation of the implementation and workflow.
+👨‍💻 Project Information
 
-📚 Key Learnings
+Project: Retail Sales Data Engineering & Analytics Pipeline
 
-- Understanding layered data architecture.
-- Exploring data engineering workflows.
-- Learning data ingestion and transformation concepts.
-- Working with Snowflake and SQL.
-- Understanding end-to-end retail data processing.
+Domain: Data Engineering, Data Analytics & Generative AI
 
-👨‍💻 Project Type
+Platform: Snowflake
 
-Hands-on / Capstone Training Project
+Project Type: Capstone Project
 
-Author
-
-Munnuru Manik Bharath
 ---
 
-This repository is intended for educational and portfolio purposes. Only independently shareable and authorized project documentation is included.
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
